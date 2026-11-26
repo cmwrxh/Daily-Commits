@@ -1564,3 +1564,9 @@ console.log('Busy but breathing — commit #262');
 // 2026-11-25 quick JS
 console.log('Busy but breathing — commit #263');
 ```
+
+
+```
+-- 2026-11-26 busy learn
+SELECT 'Still trying' AS mindset FROM dual;
+```
