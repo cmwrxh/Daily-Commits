@@ -1624,3 +1624,9 @@ const val = null ?? 'default when busy';
 // 2026-12-08 quick JS
 console.log('Busy but breathing — commit #273');
 ```
+
+
+```
+-- 2026-12-09 busy learn
+SELECT 'Still trying' AS mindset FROM dual;
+```
