@@ -1630,3 +1630,9 @@ console.log('Busy but breathing — commit #273');
 -- 2026-12-09 busy learn
 SELECT 'Still trying' AS mindset FROM dual;
 ```
+
+
+```
+// 2026-12-11 null check
+const val = null ?? 'default when busy';
+```
