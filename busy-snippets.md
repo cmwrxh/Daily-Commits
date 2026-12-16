@@ -1654,3 +1654,9 @@ console.log('Busy but breathing — commit #277');
 -- 2026-12-15 busy learn
 SELECT 'Still trying' AS mindset FROM dual;
 ```
+
+
+```
+-- 2026-12-16 simple
+BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
+```
