@@ -1672,3 +1672,9 @@ BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
 -- 2026-12-17 simple
 BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
 ```
+
+
+```
+-- 2026-12-18 simple
+BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
+```
