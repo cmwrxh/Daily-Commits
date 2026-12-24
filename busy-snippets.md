@@ -1702,3 +1702,9 @@ const val = null ?? 'default when busy';
 // 2026-12-23 quick JS
 console.log('Busy but breathing — commit #286');
 ```
+
+
+```
+-- 2026-12-24 simple
+BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
+```
