@@ -1708,3 +1708,9 @@ console.log('Busy but breathing — commit #286');
 -- 2026-12-24 simple
 BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
 ```
+
+
+```
+-- 2026-12-25 simple
+BEGIN DBMS_OUTPUT.PUT_LINE('One line at a time'); END;
+```
