@@ -1726,3 +1726,9 @@ const val = null ?? 'default when busy';
 // 2026-12-28 quick JS
 console.log('Busy but breathing — commit #290');
 ```
+
+
+```
+// 2026-12-29 null check
+const val = null ?? 'default when busy';
+```
