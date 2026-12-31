@@ -1738,3 +1738,9 @@ const val = null ?? 'default when busy';
 // 2026-12-30 null check
 const val = null ?? 'default when busy';
 ```
+
+
+```
+-- 2026-12-31 busy learn
+SELECT 'Still trying' AS mindset FROM dual;
+```
